@@ -1,0 +1,7 @@
+server_name,host,port,protocol,method,status,product,price,currency
+Example HTTP Server,0.0.0.0,8080,HTTP,GET,Running,Basic Hosting,5.99,GBP
+Example HTTP Server,0.0.0.0,8080,HTTP,GET,Running,Basic Hosting,5.99,GBP
+Example HTTP Server,0.0.0.0,8080,HTTP,HEAD,Running,Standard Hosting,12.99,GBP
+Example HTTP Server,0.0.0.0,8080,HTTP,HEAD,Running,Standard Hosting,12.99,GBP
+Example HTTP Server,0.0.0.0,8080,HTTP,GET,Running,Premium Hosting,24.99,GBP
+Example HTTP Server,0.0.0.0,8080,HTTP,GET,Running,Premium Hosting,24.99,GBP
